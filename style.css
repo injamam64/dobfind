@@ -1,0 +1,82 @@
+body {
+    font-family: "Segoe UI", Tahoma, sans-serif;
+    background: linear-gradient(135deg, #667eea, #764ba2);
+    min-height: 100vh;
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Main card */
+.container {
+    width: 380px;
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+}
+
+/* Heading */
+.container h2 {
+    text-align: center;
+    color: #4a3aff;
+    margin-bottom: 20px;
+}
+
+/* Input box */
+input {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    border: 2px solid #dcdcdc;
+    outline: none;
+    transition: border 0.3s;
+}
+
+input:focus {
+    border-color: #4a3aff;
+}
+
+/* Suggestions list */
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 8px;
+    border-radius: 6px;
+    overflow: hidden;
+    border: 1px solid #ddd;
+    max-height: 160px;
+    overflow-y: auto;
+}
+
+/* Suggestion item */
+ul li {
+    padding: 10px;
+    background: #f7f7ff;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s;
+}
+
+ul li:nth-child(even) {
+    background: #eef0ff;
+}
+
+ul li:hover {
+    background: #4a3aff;
+    color: white;
+}
+
+/* Result box */
+#result {
+    margin-top: 18px;
+    padding: 12px;
+    border-radius: 6px;
+    background: #e7f9ed;
+    color: #1e7e34;
+    font-size: 17px;
+    font-weight: bold;
+    text-align: center;
+    border: 1px solid #b7e4c7;
+}
